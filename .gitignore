@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# API keys
+.env
+.env.*
+
+# Resume files
+resumes/
+
+# OS files
+desktop.ini
+.DS_Store
+
+# Logs
+*.log
